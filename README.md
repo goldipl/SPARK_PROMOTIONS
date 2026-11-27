@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    <strong>Language:</strong> Polish 🇵🇱 | <strong>Platform:</strong> Web | <strong>Framework:</strong> Vanilla PHP | <strong>Purpose:</strong> Educational / Portfolio Project
+    <strong>Language:</strong> Polish 🇵🇱 | <strong>Platform:</strong> Web | <strong>Framework:</strong> Vanilla PHP | <strong>Purpose:</strong> Portfolio Project (view only)
 </p>
 
 ## Table of Contents
@@ -214,16 +214,8 @@ SPARK_PROMOTIONS/
 
 ## License
 
-Copyright © 2026 Marcin. All rights reserved.
-
-This project is protected by copyright law and is intended exclusively for educational use. It may not be used for commercial purposes, copied, redistributed, modified, republished, or incorporated into other projects without the explicit written permission of the author.
-
-The author retains all rights to the source code, design, assets, text, and visual content included in this repository. No part of this project may be copied or reused without authorization.
-
-This project is for education only. It is not for commercial use and it is not allowed to copy or distribute without written consent from the author.
-
-See [LICENSE.md](LICENSE.md) for the formal notice.
+**View only. All rights reserved.** This repository is public so the project can be reviewed as part of a portfolio. It is not open source. Copying, reproducing, distributing, modifying, deploying or using the code, design or content in any other project, including for AI training, is prohibited without prior written permission. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
-**Spark Promotions** - Professional promotional products website for educational and portfolio purposes only.
+**Spark Promotions** - Design and development by **[mgodlewskidev.pl](https://mgodlewskidev.pl/)**. Published for portfolio purposes only.
